@@ -26,6 +26,8 @@ This repository aims to collect them all in one place.
 
 🔥 [Freepik AI (Third-party)](https://www.freepikai.net/)
 
+🔥 [Pireel](https://pireel.com/en)
+
 ---
 
 ## 📦 What You'll Find
