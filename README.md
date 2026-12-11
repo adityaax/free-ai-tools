@@ -33,6 +33,7 @@ This repository aims to collect them all in one place.
 - 🤖 Chatbots & General AI
 - 🧩 AI Agents
 - 💻 Coding
+- 🔓 Open Source
 - ⚡ Prompt Generation
 - 🎨 Image Generation
 - 🎬 Video Generation
@@ -121,21 +122,21 @@ This repository aims to collect them all in one place.
 | 58 | 🎬 | Creatify | https://creatify.ai/ | 🔵 Resetting Limits | Create AI UGC Ads on Demand |
 | 59 | 📊 | PPT AI | https://ppt.ai/ | 🔵 Resetting Limits | Transform documents, spreadsheets, audio, or video into 20+ professional slides |
 | 60 | 🎨 🎬 | Freepik AI (Third-party) | https://www.freepikai.net/ | 🟢 Unlimited | Free & unlimited AI image and video generation |
-| 61 | 🎬 | Agnes Video Generator | https://video.lichuanyang.top/zh/demo | 🟢 Unlimited | Open-source, self-hosted AI video generator — completely free |
+| 61 | 🎬 🔓 | Agnes Video Generator | https://video.lichuanyang.top/zh/demo | 🟢 Unlimited | Open-source, self-hosted AI video generator — completely free |
 | 62 | 🎨 | Vexyn | https://vexyn.app/ | 🟢 Unlimited | AI image generation that runs entirely on your device |
 | 63 | 🎬 | Toolbly AI Video Generator | https://toolbly.com/ai-tools/free-ai-video-generator | 🟢 Unlimited | Generate unlimited free AI videos directly in your browser |
 | 64 | 🎬 | LoreMotion | https://loremotion.com/generate | 🟢 Unlimited | No subscription, No credits, No paywall on quality, A short ad covers the GPU bill |
 | 65 | 🎬 🎨 🎙️ ✂️ | HyVideo | https://hyvideo.app/ | 🟢 Unlimited | Professional AI video tools, Free forever · No credit card · No watermarks |
 | 66 | ⚡ 🎬 🎨 🛠️ | PromptSpace | https://www.promptspace.in/ | 🟢 Unlimited | 5,000+ free prompts, AI image generator, video, upscaler, logo etc., — no signup, browser-based |
 | 67 | 📊 | Smallppt | https://smallppt.com/ | 🔴 Limited | AI-powered presentation maker for creating professional slides |
-| 68 | 🧩 💻 | YYLO | https://yylo.dev/ | 🟢 Unlimited | Open-source command-line orchestrator for AI coding agents with typed task and merge workflows — free, MIT, BYOK |
+| 68 | 🧩 💻 🔓 | YYLO | https://yylo.dev/ | 🟢 Unlimited | Open-source command-line orchestrator for AI coding agents with typed task and merge workflows — free, MIT, BYOK |
 | 69 | 🌍 🎨 | Manga Translator | https://www.mangatranslate.com/ | 🔵 Resetting Limits | AI-powered manga translation with original artwork preservation |
 | 70 | ✍️ | ImagineYourBook | https://www.imagineyourbook.com/ | 🔴 Limited | AI book-writing app for turning ideas and notes into complete manuscript drafts |
 | 71 | 🧩 🌐 | deed.page | https://deed.page/ | 🔴 Limited | Allows AI agents to publish static webpages and HTML content |
 | 72 | 🤖 📚 | StudyArena | https://studyarena.com/ | 🔴 Limited | Allows users to compare responses from multiple AI models side by side |
 | 73 | 🧩 🌐 | Kite | https://kite.new/ | 🔵 Resetting Limits | AI-powered design tool where humans and AI agents collaborate on the same design canvas |
 | 74 | 💻 📚 | Free LLM API Hub | https://freellmapihub.com/ | 🟢 Unlimited | Open dataset of LLM APIs with free tiers or trial credits, each entry dated and sourced; no signup |
-| 75 | ✂️ 🎬 🎨 | Pireel | https://www.pireel.com/	| 🔴 Limited |	AI-powered video and image creation and editing tool with kinetic captions, graphics, and personal branding |
+| 75 | ✂️ 🎬 🎨 🔓 | Pireel | https://www.pireel.com/	| 🔴 Limited |	AI-powered video and image creation and editing tool with kinetic captions, graphics, and personal branding |
 
 ---
 
