@@ -135,6 +135,7 @@ This repository aims to collect them all in one place.
 | 72 | 🤖 📚 | StudyArena | https://studyarena.com/ | 🔴 Limited | Allows users to compare responses from multiple AI models side by side |
 | 73 | 🧩 🌐 | Kite | https://kite.new/ | 🔵 Resetting Limits | AI-powered design tool where humans and AI agents collaborate on the same design canvas |
 | 74 | 💻 📚 | Free LLM API Hub | https://freellmapihub.com/ | 🟢 Unlimited | Open dataset of LLM APIs with free tiers or trial credits, each entry dated and sourced; no signup |
+| 75 | ✂️ 🎬 🎨 | Pireel | https://www.pireel.com/	| 🔴 Limited |	AI-powered video and image creation and editing tool with kinetic captions, graphics, and personal branding |
 
 ---
 
