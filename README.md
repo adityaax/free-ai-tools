@@ -139,6 +139,7 @@ This repository aims to collect them all in one place.
 | 73 | 🧩 🌐 | Kite | https://kite.new/ | 🔵 Resetting Limits | AI-powered design tool where humans and AI agents collaborate on the same design canvas |
 | 74 | 💻 📚 | Free LLM API Hub | https://freellmapihub.com/ | 🟢 Unlimited | Open dataset of LLM APIs with free tiers or trial credits, each entry dated and sourced; no signup |
 | 75 | ✂️ 🎬 🎨 🔓 | Pireel | https://www.pireel.com/	| 🔴 Limited |	AI-powered video and image creation and editing tool with kinetic captions, graphics, and personal branding |
+| 76 | 🔍 | SkipWaitlist | https://skipwaitlist.com/ | 🟢 Unlimited | Free community exchange for AI invite codes and referral links — no account needed, each code is revealed only to whoever claims it |
 
 ---
 
