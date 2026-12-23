@@ -142,7 +142,7 @@ This repository aims to collect them all in one place.
 | 76 | 🤖 🧩 🔓 🔍 📚 | Health Vietnam | https://healthvietnam.com/ | 🟢 Unlimited | Free, browser-private health encyclopedia (15 languages), 41 clinical/nutrition calculators, 5 Agent Skills & zero-auth Remote MCP (CC BY 4.0) |
 | 77 | 🧩 🛠️ | AutoCat | https://autocatsol.com/ | 🟢 Unlimited | AI-powered Solana analytics platform for token and wallet tracking |
 | 78 | 🔍 | SkipWaitlist | https://skipwaitlist.com/ | 🟢 Unlimited | SkipWaitlist is a community platform for sharing and claiming invite codes for exclusive AI tools and assistants |
-| 79 | 🤖 💻 | Seb AI | https://sebaioffical.lovable.app | 🔵 Resetting Limits | Free AI chat, no sign-up needed, with free S1 Mini, S1, S1 Pro, S2, Coder and S3 models; premium S4 and S4.1 allow 12 messages/day on the free plan. |
+| 79 | 🤖 💻 🎨 | Seb AI | https://sebaioffical.lovable.app | 🔵 Resetting Limits | An AI‑powered platform that provides multiple proprietary models for chat, code, and image generation, along with a developer portal, API access, and related tools |
 
 ---
 
