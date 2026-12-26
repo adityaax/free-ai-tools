@@ -183,6 +183,12 @@ Thanks to these amazing people for contributing to this project:
   <img src="https://contrib.rocks/image?repo=adityaax/free-ai-tools" />
 </a>
 
+## Contributors Through Issues (Non-PR Contributors)
+
+<a href="https://github.com/yygmind">
+  <img src="https://github.com/yygmind.png" width="60" height="60" alt="yygmind"/>
+</a>
+
 ---
 
 ## 📌 Guidelines
