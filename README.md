@@ -155,6 +155,7 @@ This repository aims to collect them all in one place.
 | 79 | 🤖 💻 🎨 | Seb AI | https://sebaioffical.lovable.app | 🔵 Resetting Limits | An AI‑powered platform that provides multiple proprietary models for chat, code, and image generation, along with a developer portal, API access, and related tools |
 | 80 |⚡| AIGC Ultra Prompt | https://prompts.aigcultra.com/ | 🟢 Unlimited | A free AI prompt engineering toolkit for converting, optimizing, and generating prompts for various AI video-generation models |
 | 81 | 🔍 🛠️ | Shuka Planet | https://shukaplanet.com/en/ | 🟢 Unlimited | Free AI subscription price comparison: daily ChatGPT Plus/Claude/Gemini listings labelled by delivery type and warranty, open price data, no signup |
+| 82 | 🎬 | LobbyClip | https://www.lobbyclip.com/ | 🔴 Limited | AI-powered video generation platform that converts two individual photos into a short, two-person performance video using predefined scenes and templates |
 
 ---
 
@@ -188,6 +189,10 @@ Thanks to these amazing people for contributing to this project:
 
 <a href="https://github.com/yygmind">
   <img src="https://github.com/yygmind.png" width="60" height="60" alt="yygmind"/>
+</a>
+
+<a href="https://github.com/jimmysenior">
+  <img src="https://github.com/jimmysenior.png" width="60" height="60" alt="jimmysenior"/>
 </a>
 
 ---
