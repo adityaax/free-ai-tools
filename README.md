@@ -154,6 +154,7 @@ This repository aims to collect them all in one place.
 | 78 | 🔍 | SkipWaitlist | https://skipwaitlist.com/ | 🟢 Unlimited | SkipWaitlist is a community platform for sharing and claiming invite codes for exclusive AI tools and assistants |
 | 79 | 🤖 💻 🎨 | Seb AI | https://sebaioffical.lovable.app | 🔵 Resetting Limits | An AI‑powered platform that provides multiple proprietary models for chat, code, and image generation, along with a developer portal, API access, and related tools |
 | 80 |⚡| AIGC Ultra Prompt | https://prompts.aigcultra.com/ | 🟢 Unlimited | A free AI prompt engineering toolkit for converting, optimizing, and generating prompts for various AI video-generation models |
+| 81 | 🔍 🛠️ | Shuka Planet | https://shukaplanet.com/en/ | 🟢 Unlimited | Free AI subscription price comparison: daily ChatGPT Plus/Claude/Gemini listings labelled by delivery type and warranty, open price data, no signup |
 
 ---
 
