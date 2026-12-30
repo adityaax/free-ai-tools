@@ -158,6 +158,7 @@ This repository aims to collect them all in one place.
 | 82 | 🎬 | LobbyClip | https://www.lobbyclip.com/ | 🔴 Limited | AI-powered video generation platform that converts two individual photos into a short, two-person performance video using predefined scenes and templates |
 | 83 | 💻 🔍 | DSH Explore | https://dshapp.ai/ | 🟢 Unlimited | Browse interactive projects and copy coding prompts without signing in. DSH Explore is completely free to use. Model usage in a separate coding assistant may cost extra |
 | 84 | 🤖 🧩 | Agentkit | https://agentkit.ai/ | 🔵 Resetting Limits | No-code AI chatbot and agent-building platform. You can train chatbots using your website, PDFs, documents, text, and custom Q&A pairs, then embed them on your website |
+| 85 | 🔍 🛠️ | 58q8 (山羊胡导航) | https://www.58q8.com/ | 🟢 Unlimited | A free AI tools discovery and comparison platform featuring 1,294+ tools across 24 scenario-based categories |
 
 ---
 
@@ -199,6 +200,10 @@ Thanks to these amazing people for contributing to this project:
 
 <a href="https://github.com/attentionhead">
   <img src="https://github.com/attentionhead.png" width="60" height="60" alt="attentionhead"/>
+</a>
+
+<a href="https://github.com/xujinlong76-star">
+  <img src="https://github.com/xujinlong76-star.png" width="60" height="60" alt="xujinlong76-star"/>
 </a>
 
 ---
