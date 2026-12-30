@@ -156,7 +156,7 @@ This repository aims to collect them all in one place.
 | 80 |⚡| AIGC Ultra Prompt | https://prompts.aigcultra.com/ | 🟢 Unlimited | A free AI prompt engineering toolkit for converting, optimizing, and generating prompts for various AI video-generation models |
 | 81 | 🔍 🛠️ | Shuka Planet | https://shukaplanet.com/en/ | 🟢 Unlimited | Free AI subscription price comparison: daily ChatGPT Plus/Claude/Gemini listings labelled by delivery type and warranty, open price data, no signup |
 | 82 | 🎬 | LobbyClip | https://www.lobbyclip.com/ | 🔴 Limited | AI-powered video generation platform that converts two individual photos into a short, two-person performance video using predefined scenes and templates |
-| 83 | 💻 🔍 | DSH Explore | https://dshapp.ai/ | 🟢 Unlimited | Browse interactive projects and copy coding prompts without signing in. Model usage in a separate coding assistant may cost extra. |
+| 83 | 💻 🔍 | DSH Explore | https://dshapp.ai/ | 🟢 Unlimited | Browse interactive projects and copy coding prompts without signing in. DSH Explore is completely free to use. Model usage in a separate coding assistant may cost extra |
 
 ---
 
