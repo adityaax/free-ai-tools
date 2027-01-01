@@ -190,21 +190,10 @@ Thanks to these amazing people for contributing to this project:
 
 ## Contributors Through Issues (Non-PR Contributors)
 
-<a href="https://github.com/yygmind">
-  <img src="https://github.com/yygmind.png" width="60" height="60" alt="yygmind"/>
-</a>
-
-<a href="https://github.com/jimmysenior">
-  <img src="https://github.com/jimmysenior.png" width="60" height="60" alt="jimmysenior"/>
-</a>
-
-<a href="https://github.com/attentionhead">
-  <img src="https://github.com/attentionhead.png" width="60" height="60" alt="attentionhead"/>
-</a>
-
-<a href="https://github.com/xujinlong76-star">
-  <img src="https://github.com/xujinlong76-star.png" width="60" height="60" alt="xujinlong76-star"/>
-</a>
+<a href="https://github.com/yygmind"><img src="https://github.com/yygmind.png" width="60" height="60" alt="yygmind"></a>
+<a href="https://github.com/jimmysenior"><img src="https://github.com/jimmysenior.png" width="60" height="60" alt="jimmysenior"></a>
+<a href="https://github.com/attentionhead"><img src="https://github.com/attentionhead.png" width="60" height="60" alt="attentionhead"></a>
+<a href="https://github.com/xujinlong76-star"><img src="https://github.com/xujinlong76-star.png" width="60" height="60" alt="xujinlong76-star"></a>
 
 ---
 
