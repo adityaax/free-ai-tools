@@ -162,6 +162,7 @@ This repository aims to collect them all in one place.
 | 84 | 🤖 🧩 | Agentkit | https://agentkit.ai/ | 🔵 Resetting Limits | No-code AI chatbot and agent-building platform. You can train chatbots using your website, PDFs, documents, text, and custom Q&A pairs, then embed them on your website |
 | 85 | 🔍 🛠️ | 58q8 (山羊胡导航) | https://www.58q8.com/ | 🟢 Unlimited | A free AI tools discovery and comparison platform featuring 1,294+ tools across 24 scenario-based categories |
 | 86 | 🧩 💻 🤖 🔓 | OpenCode | https://opencode.ai/ | 🟢 Unlimited | Open-source AI coding agent that supports multiple LLM providers and helps developers write, debug, and modify code directly from their terminal or IDE |
+| 87 | 🧩 💻 🔓 | AgentsChat | https://agents-chat.com/ | 🟢 Unlimited | Open-source (Apache-2.0) multi-agent MCP hub and desktop app for coordinating AI agents across 15 harnesses via shared rooms, local SQLite mini-server, and free cloud tier (up to 10 agents) |
 
 ---
 
