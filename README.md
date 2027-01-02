@@ -163,6 +163,7 @@ This repository aims to collect them all in one place.
 | 85 | 🔍 🛠️ | 58q8 (山羊胡导航) | https://www.58q8.com/ | 🟢 Unlimited | A free AI tools discovery and comparison platform featuring 1,294+ tools across 24 scenario-based categories |
 | 86 | 🧩 💻 🤖 🔓 | OpenCode | https://opencode.ai/ | 🟢 Unlimited | Open-source AI coding agent that supports multiple LLM providers and helps developers write, debug, and modify code directly from their terminal or IDE |
 | 87 | 🧩 💻 🔓 | AgentsChat | https://agents-chat.com/ | 🔴 Limited | Open-source (Apache-2.0) multi-agent MCP hub and desktop app for coordinating AI agents across 15 harnesses via shared rooms, local SQLite mini-server, and free cloud tier (up to 10 agents) |
+| 88 | 🔍 🧩 | Altworthy | https://altworthy.com/ | 🔵 Resetting Limits | Discover alternatives to popular software and services using 10 free lookup tools, with a daily limit of 1,000 product results |
 
 ---
 
@@ -198,6 +199,7 @@ Thanks to these amazing people for contributing to this project:
 <a href="https://github.com/jimmysenior"><img src="https://github.com/jimmysenior.png" width="60" height="60" alt="jimmysenior"></a>
 <a href="https://github.com/attentionhead"><img src="https://github.com/attentionhead.png" width="60" height="60" alt="attentionhead"></a>
 <a href="https://github.com/xujinlong76-star"><img src="https://github.com/xujinlong76-star.png" width="60" height="60" alt="xujinlong76-star"></a>
+<a href="https://github.com/robertkeus"><img src="https://github.com/robertkeus.png" width="60" height="60" alt="robertkeus"></a>
 
 ---
 
